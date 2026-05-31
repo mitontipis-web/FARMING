@@ -91,6 +91,8 @@ img { max-width: 100%; display: block; }
   border-radius: 8px; border: 1.5px solid var(--gold);
 }
 .brand__mark--sm { width: 40px; height: 40px; font-size: 1rem; }
+.brand__logo { width: 46px; height: 46px; border-radius: 8px; }
+.brand__logo--sm { width: 40px; height: 40px; }
 .brand__text { display: flex; flex-direction: column; line-height: 1.1; }
 .brand__name { font-family: "Playfair Display", serif; font-weight: 700; color: var(--navy); font-size: 1.05rem; }
 .brand__sub { font-size: 0.72rem; letter-spacing: 3px; text-transform: uppercase; color: var(--gold-dark); }
@@ -154,6 +156,24 @@ img { max-width: 100%; display: block; }
 .card h3 { color: var(--navy); font-size: 1.3rem; margin-bottom: 10px; }
 .card p { color: var(--muted); font-size: 0.96rem; }
 
+/* About photo */
+.about__photo { width: 100%; height: 220px; object-fit: cover; border-radius: var(--radius); margin: 4px 0 22px; box-shadow: var(--shadow); }
+
+/* Team */
+.team { background: #fff; }
+.team__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 26px; }
+.member { background: #fff; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow); border: 1px solid var(--line); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+.member:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+.member__photo { width: 100%; height: 260px; object-fit: cover; display: block; }
+.member__body { padding: 22px 24px 26px; }
+.member__body h3 { color: var(--navy); font-size: 1.3rem; margin-bottom: 4px; }
+.member__role { color: var(--gold-dark); font-weight: 600; font-size: 0.9rem; margin-bottom: 10px; }
+.member__bio { color: var(--muted); font-size: 0.94rem; }
+
+/* Map */
+.map__wrap { margin-top: 50px; }
+.map { width: 100%; height: 360px; border: 0; border-radius: var(--radius); box-shadow: var(--shadow); }
+
 /* Why */
 .why { background: var(--navy); }
 .why__grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 26px; }
@@ -206,7 +226,7 @@ img { max-width: 100%; display: block; }
 /* Responsive */
 @media (max-width: 900px) {
   .about__grid, .contact__grid { grid-template-columns: 1fr; }
-  .cards { grid-template-columns: repeat(2, 1fr); }
+  .cards, .team__grid { grid-template-columns: repeat(2, 1fr); }
   .why__grid { grid-template-columns: repeat(2, 1fr); }
   .footer__inner { grid-template-columns: 1fr 1fr; }
 }
@@ -228,7 +248,7 @@ img { max-width: 100%; display: block; }
 
 @media (max-width: 560px) {
   .section { padding: 64px 0; }
-  .cards, .why__grid, .footer__inner { grid-template-columns: 1fr; }
+  .cards, .why__grid, .team__grid, .footer__inner { grid-template-columns: 1fr; }
   .hero__stats { gap: 26px; }
   .topbar__inner { justify-content: center; gap: 14px; }
 }
