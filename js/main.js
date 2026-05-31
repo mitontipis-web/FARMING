@@ -42,12 +42,15 @@ if (form) {
       return;
     }
 
-    const text =
-      `Hello Samuel Nkoyo & Co Advocates,%0A%0A` +
-      `Name: ${encodeURIComponent(name)}%0A` +
-      `Phone: ${encodeURIComponent(phone)}%0A` +
-      `Service: ${encodeURIComponent(service)}%0A` +
-      `Message: ${encodeURIComponent(message || "(none)")}`;
+    const lines = [
+      "Hello Samuel Nkoyo & Co Advocates,",
+      "",
+      `Name: ${name}`,
+      `Phone: ${phone}`,
+      `Service: ${service}`,
+      `Message: ${message || "(none)"}`,
+    ];
+    const text = encodeURIComponent(lines.join("\n"));
 
     if (formNote) {
       formNote.textContent = "Thank you! Opening WhatsApp so you can send your request...";
